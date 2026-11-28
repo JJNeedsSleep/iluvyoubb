@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>For You (geminitestv1.35)</title>
+  <title>For You</title>
   <style>
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -606,18 +606,6 @@
       text-shadow: 0 2px 12px rgba(22, 255, 156, 0.25);
       word-break: break-word;
     }
-
-    /* Version Watermark (Bottom Right) */
-    #version-watermark {
-      position: fixed;
-      bottom: calc(10px + env(safe-area-inset-bottom, 0px));
-      right: 15px;
-      font-size: 11px;
-      color: #5f6368;
-      font-family: monospace;
-      pointer-events: none;
-      z-index: 700;
-    }
   </style>
 </head>
 <body>
@@ -704,8 +692,6 @@
       </div>
     </div>
   </div>
-
-  <div id="version-watermark">geminitestv1.35</div>
 
   <script>
     const errorBannerEl = document.getElementById("debug-error-banner");
